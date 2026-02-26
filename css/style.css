@@ -1,6 +1,103 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
 body{
-    background-color: orangered;
+    overflow: hidden; 
+    background-color: #9e7505;
+    background-image:url("../img/haggis.webp");
+    margin: 0px;
 }
+
+
+/* text */
 h1{
-color: brown; background-color: aliceblue;
+  font: size 60px;
+  font-family: "papyrus-std", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  background-color: rgb(255, 7, 218);
+  
 }
+
+h2{
+font-size: 20px;
+  font-family: "papyrus-std", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  background-color: rgb(196, 146, 65);
+
+}
+
+.why {
+    font-size: 150px;
+    text-align: center;
+    color: rgb(70, 35, 83);
+   -webkit-text-stroke: 3px greenyellow;
+   z-index: 10;
+}
+
+
+
+/* images */
+
+.haggis{
+    width: 400px;
+    position: relative;
+    top: -300px;
+    background-color: aqua;
+    border-radius: 120px;
+    z-index: 1;
+}
+
+.man{
+    width: 500px;
+    position: relative;
+    top: -200px;
+    left: 450px;
+    bottom: 500px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 170px;
+    z-index: 1;
+   
+}
+
+.face{
+  width: 250px;
+  position: relative;
+  top: -775px;      
+  left: -900px;       
+  z-index: 20;      
+}
+
+
+
+/*animations*/
+
+@keyframes haggis {
+  0%   { transform: scale(1) rotate(-3deg); }
+  50%  { transform: scale(1.08) rotate(3deg); }
+  100% { transform: scale(1) rotate(-3deg); }
+}
+
+.haggis{
+  animation: haggis .5s infinite ease-in-out;
+}
+
+@keyframes man {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.man {
+animation: man 1.5s infinite
+
+}
+
+
+  
